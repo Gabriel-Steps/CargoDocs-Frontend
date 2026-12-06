@@ -1,0 +1,44 @@
+<div class="div-container-login-page">
+    <div class="div-container-image">
+        <img src="/assets/image-access-pages.webp" alt="">
+    </div>
+    <div class="div-container-access">
+        <h1>BEM-VINDO DE VOLTA!</h1>
+        <p>Acesse o nosso sistema para usar nossos serviços</p>
+        <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+            <app-input-component 
+            type="email"
+            placeholder="Digite o seu e-mail"
+            [control]="loginForm.controls.email"
+            label="E-mail"
+            [required]="true" />
+
+            @if (loginForm.controls.email.touched &&
+                loginForm.controls.email.hasError('required')) {
+                <small class="small-text-error-input">O e-mail é obrigatório.</small>
+            }
+
+            @if (loginForm.controls.email.touched &&
+                loginForm.controls.email.hasError('email')) {
+                <small class="small-text-error-input">Informe um e-mail válido.</small>
+            }
+
+
+            <app-input-component 
+            type="password"
+            placeholder="Digite a sua senha"
+            [control]="loginForm.controls.password"
+            label="Senha"
+            [required]="true" />
+
+            @if (loginForm.controls.password.touched &&
+                loginForm.controls.password.hasError('required')) {
+                <small class="small-text-error-input">A senha é obrigatória.</small>
+            }
+
+            <app-button-component type="submit">
+                Entrar
+            </app-button-component>
+        </form>
+    </div>
+</div>

@@ -1,0 +1,39 @@
+:host {
+  display: block;
+  width: 100%;
+  min-width: 0;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+
+  &.primary {
+    background-color: #0F52BA;
+    color: white;
+
+    &:hover:not(:disabled) {
+      background-color: #0e4caa;
+    }
+  }
+
+  &.secondary {
+    background-color: #e5e7eb;
+    color: #1156be;
+
+    &:hover:not(:disabled) {
+      background-color: #d1d5db;
+    }
+  }
+}

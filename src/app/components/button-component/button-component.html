@@ -1,0 +1,12 @@
+<button
+    [type]="type"
+    [disabled]="disabled ||loading"
+    [class.primary]="variant === 'primary'"
+    [class.secondary]="variant === 'secondary'"
+    (click)="clicked.emit()"> 
+@if(loading){
+    carregando...
+}@else{
+    <ng-content />
+}
+</button>

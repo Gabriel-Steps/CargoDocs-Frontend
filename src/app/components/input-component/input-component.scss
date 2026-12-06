@@ -1,0 +1,44 @@
+:host {
+    display: block;
+    width: 100%;
+    min-width: 0;
+}
+
+.div-container-input-component {
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-direction: column;
+    gap: 8px;
+
+    label{
+        font-size: 20px;
+    }
+
+    b{
+        color: #FF0000;
+        font-weight: bold;
+        font-size: 18px;
+    }
+
+    .div-container-input{
+        width: 100%;
+        padding: 8px;
+        border: 1px solid #00000050;
+        border-radius: 4px;
+        box-shadow: 1px 1px 10px #00000015;
+
+        input{
+            width: 100%;
+            font-size: 20px;
+            border: none;
+            background-color: transparent;
+        }
+
+        input:focus {
+            outline: none;
+            box-shadow: none;
+        }
+    }
+}
